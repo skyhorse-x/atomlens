@@ -1,0 +1,530 @@
+{
+    "success": true,
+    "data": [
+        {
+            "category": "头部",
+            "subcategory": "肤质优化",
+            "group": "皮肤质感",
+            "items": [
+                {
+                    "name": "smooth_skin",
+                    "label": "肌肤平滑",
+                    "description": "适用于粗糙肌肤，平滑纹理",
+                    "prompts": "平滑肌肤纹理",
+                    "default": 50
+                },
+                {
+                    "name": "whiten_skin",
+                    "label": "肤色美白",
+                    "description": "适用于暗沉肌肤，提亮肤色",
+                    "prompts": "提亮肤色",
+                    "default": 30
+                },
+                {
+                    "name": "even_tone",
+                    "label": "均匀肤色",
+                    "description": "适用于肤色不均，平衡色差",
+                    "prompts": "平衡肤色",
+                    "default": 30
+                },
+                {
+                    "name": "remove_acne",
+                    "label": "去痘痘",
+                    "description": "适用于痘痘肌肤，去除痘痘",
+                    "prompts": "去除面部痘痘",
+                    "default": 50
+                },
+                {
+                    "name": "remove_spots",
+                    "label": "去色斑",
+                    "description": "适用于色斑肌肤，淡化色斑",
+                    "prompts": "淡化面部色斑",
+                    "default": 50
+                },
+                {
+                    "name": "remove_wrinkles",
+                    "label": "去皱纹",
+                    "description": "适用于细纹或皱纹，减少皱纹",
+                    "prompts": "减少面部皱纹",
+                    "default": 50
+                },
+                {
+                    "name": "pores_refine",
+                    "label": "毛孔细化",
+                    "description": "适用于粗大毛孔，收缩毛孔",
+                    "prompts": "收缩毛孔",
+                    "default": 50
+                },
+                {
+                    "name": "remove_red_veins",
+                    "label": "去红血丝",
+                    "description": "适用于红血丝肌肤，减轻红血丝",
+                    "prompts": "减轻红血丝",
+                    "default": 50
+                }
+            ]
+        },
+        {
+            "category": "头部",
+            "subcategory": "五官微调",
+            "group": "面部轮廓",
+            "items": [
+                {
+                    "name": "enlarge_eyes",
+                    "label": "放大眼睛",
+                    "description": "适用于小眼睛，自然放大",
+                    "prompts": "自然放大双眼",
+                    "default": 0
+                },
+                {
+                    "name": "eye_shape",
+                    "label": "眼形调整",
+                    "description": "适用于眼型优化，调整形状",
+                    "prompts": "调整眼睛形状",
+                    "default": 0
+                },
+                {
+                    "name": "double_eyelid",
+                    "label": "双眼皮调整",
+                    "description": "适用于单眼皮，优化线条",
+                    "prompts": "优化双眼皮线条",
+                    "default": 0
+                },
+                {
+                    "name": "eye_distance",
+                    "label": "眼距调整",
+                    "description": "适用于眼距不协调，微调间距",
+                    "prompts": "微调两眼间距",
+                    "default": 0
+                },
+                {
+                    "name": "brighten_eyes",
+                    "label": "眼睛提亮",
+                    "description": "适用于无神眼睛，提亮眼部",
+                    "prompts": "提亮眼部区域",
+                    "default": 50
+                },
+                {
+                    "name": "remove_dark_circles",
+                    "label": "去黑眼圈",
+                    "description": "适用于黑眼圈，淡化黑眼圈",
+                    "prompts": "淡化黑眼圈",
+                    "default": 50
+                },
+                {
+                    "name": "remove_eye_bags",
+                    "label": "去眼袋",
+                    "description": "适用于眼部浮肿，减少眼袋",
+                    "prompts": "减少眼部浮肿",
+                    "default": 50
+                },
+                {
+                    "name": "eye_whitening",
+                    "label": "眼白美白",
+                    "description": "适用于眼白发黄，提亮眼白",
+                    "prompts": "提亮眼白",
+                    "default": 50
+                },
+                {
+                    "name": "eyelash_enhance",
+                    "label": "睫毛增强",
+                    "description": "适用于稀疏睫毛，加密加长",
+                    "prompts": "加密加长睫毛",
+                    "default": 30
+                },
+                {
+                    "name": "reshape_nose",
+                    "label": "鼻型塑形",
+                    "description": "适用于鼻型不理想，调整鼻梁鼻尖",
+                    "prompts": "调整鼻梁和鼻尖",
+                    "default": 0
+                },
+                {
+                    "name": "nose_wing",
+                    "label": "鼻翼调整",
+                    "description": "适用于鼻翼过宽，调整宽度",
+                    "prompts": "调整鼻翼宽度",
+                    "default": 0
+                },
+                {
+                    "name": "nose_tip_lift",
+                    "label": "鼻尖挺翘",
+                    "description": "适用于鼻尖下垂，提升高度",
+                    "prompts": "提升鼻尖高度",
+                    "default": 0
+                },
+                {
+                    "name": "cheekbone_adjust",
+                    "label": "颧骨调整",
+                    "description": "适用于颧骨不明显，调整高度",
+                    "prompts": "调整颧骨高度",
+                    "default": 0
+                },
+                {
+                    "name": "cheekbone_highlight",
+                    "label": "颧骨高光",
+                    "description": "适用于面部轮廓不立体，添加高光",
+                    "prompts": "添加颧骨高光",
+                    "default": 0
+                },
+                {
+                    "name": "cheek_filler",
+                    "label": "苹果肌填充",
+                    "description": "适用于面部瘦削，填充苹果肌",
+                    "prompts": "填充苹果肌",
+                    "default": 0
+                },
+                {
+                    "name": "chin_adjust",
+                    "label": "下巴微调",
+                    "description": "适用于下巴不理想，优化形状",
+                    "prompts": "优化下巴形状",
+                    "default": 0
+                },
+                {
+                    "name": "jawline_adjust",
+                    "label": "下颌线调整",
+                    "description": "适用于下颌线不清晰，雕塑线条",
+                    "prompts": "雕塑下颌线条",
+                    "default": 0
+                },
+                {
+                    "name": "double_chin_reduce",
+                    "label": "双下巴减少",
+                    "description": "适用于双下巴，减少双下巴",
+                    "prompts": "减少双下巴",
+                    "default": 0
+                },
+                {
+                    "name": "ear_size",
+                    "label": "耳朵大小调整",
+                    "description": "适用于耳朵过大或过小，调整大小",
+                    "prompts": "调整耳朵大小",
+                    "default": 0
+                },
+                {
+                    "name": "earlobe_adjust",
+                    "label": "耳垂大小调整",
+                    "description": "适用于耳垂不理想，调整大小",
+                    "prompts": "调整耳垂大小",
+                    "default": 0
+                },
+                {
+                    "name": "ear_position",
+                    "label": "耳朵位置调整",
+                    "description": "适用于耳朵位置不协调，微调位置",
+                    "prompts": "微调耳朵位置",
+                    "default": 0
+                },
+                {
+                    "name": "forehead_width",
+                    "label": "额头宽度调整",
+                    "description": "适用于额头过宽或过窄，调整宽度",
+                    "prompts": "调整额头宽度",
+                    "default": 0
+                },
+                {
+                    "name": "forehead_smooth",
+                    "label": "额头平滑",
+                    "description": "适用于额头皱纹，平滑额头",
+                    "prompts": "平滑额头肌肤",
+                    "default": 50
+                },
+                {
+                    "name": "hairline_adjust",
+                    "label": "发际线调整",
+                    "description": "适用于发际线不理想，调整位置",
+                    "prompts": "调整发际线位置",
+                    "default": 0
+                }
+            ]
+        },
+        {
+            "category": "头部",
+            "subcategory": "头发调整",
+            "group": "发质调整",
+            "items": [
+                {
+                    "name": "smooth_hair",
+                    "label": "头发顺滑",
+                    "description": "适用于毛躁或干枯头发，平滑头发",
+                    "prompts": "平滑头发，增加光泽",
+                    "default": 50
+                },
+                {
+                    "name": "volume_boost",
+                    "label": "发量增加",
+                    "description": "适用于稀疏头发，增加发量",
+                    "prompts": "增加头发浓密度",
+                    "default": 0
+                },
+                {
+                    "name": "repair_hair_loss",
+                    "label": "修补缺发",
+                    "description": "适用于发际线后移或稀疏，填补缺发",
+                    "prompts": "填补头发稀疏区域",
+                    "default": 0
+                },
+                {
+                    "name": "color_change",
+                    "label": "更换发色",
+                    "description": "适用于染发需求，改变发色",
+                    "prompts": "改变头发颜色",
+                    "default": 0
+                },
+                {
+                    "name": "highlight_add",
+                    "label": "挑染",
+                    "description": "适用于增加发型层次，添加挑染",
+                    "prompts": "添加时尚挑染效果",
+                    "default": 0
+                },
+                {
+                    "name": "ombre_effect",
+                    "label": "渐变发色",
+                    "description": "适用于渐变染发，打造渐变效果",
+                    "prompts": "打造自然渐变发色",
+                    "default": 0
+                }
+            ]
+        },
+        {
+            "category": "头部",
+            "subcategory": "妆容调整",
+            "group": "妆容优化",
+            "items": [
+                {
+                    "name": "lip_volume",
+                    "label": "丰唇",
+                    "description": "适用于薄唇，增加唇部饱满度",
+                    "prompts": "增加唇部饱满度",
+                    "default": 0
+                },
+                {
+                    "name": "lip_color",
+                    "label": "唇色调整",
+                    "description": "适用于唇色不理想，调整唇色",
+                    "prompts": "调整唇色深浅",
+                    "default": 0
+                },
+                {
+                    "name": "lip_shape",
+                    "label": "唇形调整",
+                    "description": "适用于唇形不理想，调整唇形",
+                    "prompts": "调整唇形轮廓",
+                    "default": 0
+                },
+                {
+                    "name": "teeth_whitening",
+                    "label": "牙齿美白",
+                    "description": "适用于牙齿发黄，提亮牙齿",
+                    "prompts": "提亮牙齿颜色",
+                    "default": 50
+                },
+                {
+                    "name": "brow_shape",
+                    "label": "眉形调整",
+                    "description": "适用于眉形不理想，调整眉形",
+                    "prompts": "调整眉毛形状",
+                    "default": 0
+                },
+                {
+                    "name": "brow_thickness",
+                    "label": "眉毛浓密调整",
+                    "description": "适用于眉毛稀疏，调整浓密度",
+                    "prompts": "调整眉毛浓密程度",
+                    "default": 0
+                },
+                {
+                    "name": "brow_color",
+                    "label": "眉色调整",
+                    "description": "适用于眉毛颜色不协调，调整眉色",
+                    "prompts": "调整眉毛颜色",
+                    "default": 0
+                }
+            ]
+        },
+        {
+            "category": "脖子",
+            "subcategory": "",
+            "group": "脖子调整",
+            "items": [
+                {
+                    "name": "neck_smooth",
+                    "label": "脖子平滑",
+                    "description": "适用于脖子纹理粗糙，平滑脖子",
+                    "prompts": "平滑颈部肌肤",
+                    "default": 50
+                },
+                {
+                    "name": "neck_skin_tone",
+                    "label": "脖子肤色调整",
+                    "description": "适用于脖子肤色不均，调整肤色",
+                    "prompts": "调整颈部肤色",
+                    "default": 30
+                },
+                {
+                    "name": "neck_wrinkle_reduce",
+                    "label": "颈纹淡化",
+                    "description": "适用于脖子皱纹，淡化皱纹",
+                    "prompts": "淡化颈部皱纹",
+                    "default": 30
+                },
+                {
+                    "name": "neck_shadow",
+                    "label": "脖子阴影调整",
+                    "description": "适用于脖子线条不立体，优化光影",
+                    "prompts": "优化颈部光影",
+                    "default": 0
+                },
+                {
+                    "name": "neck_lengthen",
+                    "label": "脖子拉长",
+                    "description": "适用于脖子过短，视觉拉长",
+                    "prompts": "视觉拉长颈部线条",
+                    "default": 0
+                }
+            ]
+        },
+        {
+            "category": "身体",
+            "subcategory": "胳膊",
+            "group": "手臂调整",
+            "items": [
+                {
+                    "name": "slim_arms",
+                    "label": "瘦手臂",
+                    "description": "适用于手臂粗壮，减少赘肉",
+                    "prompts": "减少手臂赘肉",
+                    "default": 0
+                },
+                {
+                    "name": "arm_muscle",
+                    "label": "手臂肌肉增强",
+                    "description": "适用于手臂肌肉不明显，增强肌肉",
+                    "prompts": "增强手臂肌肉线条",
+                    "default": 0
+                },
+                {
+                    "name": "arm_smooth",
+                    "label": "手臂皮肤平滑",
+                    "description": "适用于手臂肌肤粗糙，平滑肌肤",
+                    "prompts": "平滑手臂肌肤",
+                    "default": 50
+                },
+                {
+                    "name": "arm_skin_tone",
+                    "label": "手臂肤色调整",
+                    "description": "适用于手臂肤色不均，调整肤色",
+                    "prompts": "调整手臂肤色",
+                    "default": 30
+                }
+            ]
+        },
+        {
+            "category": "身体",
+            "subcategory": "上身",
+            "group": "上身调整",
+            "items": [
+                {
+                    "name": "slim_shoulders",
+                    "label": "瘦肩",
+                    "description": "适用于肩部过宽，缩小肩部",
+                    "prompts": "缩小肩部宽度",
+                    "default": 0
+                },
+                {
+                    "name": "shoulder_width",
+                    "label": "肩宽调整",
+                    "description": "适用于肩部比例不协调，调整宽度",
+                    "prompts": "调整肩部宽度",
+                    "default": 0
+                },
+                {
+                    "name": "upper_body_slim",
+                    "label": "上身瘦身",
+                    "description": "适用于上身过胖，减少围度",
+                    "prompts": "减少上身围度",
+                    "default": 0
+                },
+                {
+                    "name": "muscle_boost",
+                    "label": "上身肌肉增强",
+                    "description": "适用于上身肌肉不明显，增强肌肉",
+                    "prompts": "增强上身肌肉线条",
+                    "default": 0
+                },
+                {
+                    "name": "chest_enhance",
+                    "label": "胸部美化",
+                    "description": "适用于胸部线条不理想，优化轮廓",
+                    "prompts": "优化胸部轮廓",
+                    "default": 0
+                },
+                {
+                    "name": "waist_slim",
+                    "label": "腰部瘦身",
+                    "description": "适用于腰部过粗，减少围度",
+                    "prompts": "减少腰部围度",
+                    "default": 0
+                }
+            ]
+        },
+        {
+            "category": "身体",
+            "subcategory": "腿部",
+            "group": "腿部调整",
+            "items": [
+                {
+                    "name": "lengthen_legs",
+                    "label": "腿部拉长",
+                    "description": "适用于腿部过短，视觉拉长",
+                    "prompts": "视觉拉长腿部线条",
+                    "default": 0
+                },
+                {
+                    "name": "slim_legs",
+                    "label": "瘦腿",
+                    "description": "适用于腿部过粗，减少围度",
+                    "prompts": "减少腿部围度",
+                    "default": 0
+                },
+                {
+                    "name": "reshape_legs",
+                    "label": "腿型调整",
+                    "description": "适用于O型腿或X型腿，调整腿型",
+                    "prompts": "调整腿型线条",
+                    "default": 0
+                },
+                {
+                    "name": "leg_smooth",
+                    "label": "腿部皮肤平滑",
+                    "description": "适用于腿部肌肤粗糙，平滑肌肤",
+                    "prompts": "平滑腿部肌肤",
+                    "default": 50
+                },
+                {
+                    "name": "leg_skin_tone",
+                    "label": "腿部肤色调整",
+                    "description": "适用于腿部肤色不均，调整肤色",
+                    "prompts": "调整腿部肤色",
+                    "default": 30
+                },
+                {
+                    "name": "thigh_slim",
+                    "label": "大腿瘦身",
+                    "description": "适用于大腿过粗，减少围度",
+                    "prompts": "减少大腿围度",
+                    "default": 0
+                },
+                {
+                    "name": "calf_slim",
+                    "label": "小腿瘦身",
+                    "description": "适用于小腿过粗，减少围度",
+                    "prompts": "减少小腿围度",
+                    "default": 0
+                }
+            ]
+        }
+    ]
+}
